@@ -1,0 +1,44 @@
+.easy{
+  color:blue;
+  background-color: red;
+  font-size: 25px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-style: italic;
+  text-align: center;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid green ;
+  text-decoration: dotted;
+  box-shadow: 2px 2px 3px black;
+  text-shadow: 4px 3px 2px red;
+}
+
+.facil {
+  color: aqua;
+  background-color: blueviolet;
+  font-size: 25px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+  text-decoration: double;
+  margin: 15px;
+  padding: 17px;
+  border: 1px solid red;
+  box-shadow: 4px 4px 4px black;
+  text-shadow: 2px 3px 4px green;
+  text-align: center;
+  
+}
+.endless{
+  font-size: 25px;
+  color:goldenrod;
+  background-color: aquamarine;
+  margin: 20px;
+  box-shadow: 7px 8px 9px;
+  text-align: center;
+  text-decoration: underline;
+  text-shadow: 2px 2px 3px burlywood;
+  padding: 23px;
+  border: 1px solid gold;
+  font-family: Georgia, 'Times New Roman', Times, serif
+}
+
